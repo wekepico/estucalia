@@ -75,7 +75,7 @@ const getSitemapData = unstable_cache(
       posts: blogRes.status === "fulfilled" ? blogRes.value.blogs : [],
     };
   },
-  ["sitemap-active-blog-data"],
+  ["sitemap-data"],
   { revalidate: BACKEND_CACHE_REVALIDATE, tags: ["sitemap"] },
 );
 

@@ -75,12 +75,6 @@ function normalizeBlogPost(raw: BlogPostRaw): BlogPost {
     };
 }
 
-export class InactiveBlogPostError extends Error {
-  constructor() {
-    super("Blog post is inactive");
-  }
-}
-
 export interface BlogPageResponse {
     blogs: BlogPost[];
     seo: SeoData | null;
@@ -92,9 +86,7 @@ export const getBlogPage = async (lang: Lang = "es"): Promise<BlogPageResponse> 
         { params: { lang } }
     );
     return {
-        blogs: data.response.blogs
-            .filter((post) => post.active === 1)
-            .map(normalizeBlogPost),
+        blogs: data.response.blogs.map(normalizeBlogPost),
         seo: data.response.seo,
     };
 };
@@ -104,6 +96,5 @@ export const getBlogPostBySlug = async (slug: string, lang: Lang = "es"): Promis
         `/v1/blog/${slug}`,
         { params: { lang } }
     );
-    if (data.data.active !== 1) throw new InactiveBlogPostError();
     return normalizeBlogPost(data.data);
 };

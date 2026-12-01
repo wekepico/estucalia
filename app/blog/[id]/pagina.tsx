@@ -14,7 +14,7 @@ import { unstable_cache } from "next/cache";
 import { notFoundIfMissing } from "@/lib/notFoundIfMissing";
 import { BACKEND_CACHE_REVALIDATE } from "@/lib/revalidate";
 
-import { getBlogPostBySlug, InactiveBlogPostError } from "@/services/bolgsServices";
+import { getBlogPostBySlug } from "@/services/bolgsServices";
 import BlogClient from "./BlogClient";
 
 export const dynamic = "force-dynamic";
@@ -26,7 +26,7 @@ const normalizeLang = (raw?: string): Lang =>
 
 const getCachedBlogPost = unstable_cache(
   async (slug: string, lang: Lang) => getBlogPostBySlug(slug, lang),
-  ["active-blog-post"],
+  ["blog-post"],
   { revalidate: BACKEND_CACHE_REVALIDATE, tags: ["blog"] },
 );
 
@@ -42,7 +42,6 @@ async function safeGet(slug: string, lang: Lang) {
   try {
     return await getCachedBlogPost(slug, lang);
   } catch (error) {
-    if (error instanceof InactiveBlogPostError) return null;
     console.error(
       `[blog/[id]] getBlogPostBySlug failed (${slug}/${lang}):`,
       error,
@@ -132,10 +131,7 @@ export default async function NoticiaPage({ params, searchParams }: Params) {
   const lang = normalizeLang(searchParams?.lang);
   const slug = decodeURIComponent(params.id);
 
-  await notFoundIfMissing(
-    () => getCachedBlogPost(slug, lang),
-    (error) => error instanceof InactiveBlogPostError,
-  );
+  await notFoundIfMissing(() => getCachedBlogPost(slug, lang));
 
   const queryClient = new QueryClient();
   await queryClient.prefetchQuery({

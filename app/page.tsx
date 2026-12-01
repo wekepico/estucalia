@@ -35,7 +35,7 @@ const getCachedHome = unstable_cache(
 
 const getCachedNews = unstable_cache(
   async (lang: Lang) => getBlogPage(lang),
-  ["home-active-news"],
+  ["home-news"],
   { revalidate: BACKEND_CACHE_REVALIDATE, tags: ["blog"] },
 );
 
