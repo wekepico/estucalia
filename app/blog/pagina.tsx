@@ -26,7 +26,7 @@ const normalizeLang = (raw?: string): Lang =>
 
 const getCachedBlogPage = unstable_cache(
   async (lang: Lang) => getBlogPage(lang),
-  ["blog-page"],
+  ["active-blog-page"],
   { revalidate: BACKEND_CACHE_REVALIDATE, tags: ["blog"] },
 );
 
