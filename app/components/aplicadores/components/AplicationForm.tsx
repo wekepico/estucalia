@@ -18,6 +18,7 @@ import { useLanguage } from "@/app/context/LanguageContext";
 import { zodResolver } from "@hookform/resolvers/zod";
 import * as z from "zod";
 import { toast, Toaster } from "react-hot-toast";
+import { sendContactMessage } from "@/services/contactMessageService";
 import { isHtml } from "../utils";
 
 type Benefit = { title: string | null; text: string | null };
@@ -84,42 +85,22 @@ export default function ApplicationForm({
     },
   });
 
-  const API_BASE = (
-    process.env.NEXT_PUBLIC_API_URL || "http://localhost:8000/api"
-  ).replace(/\/$/, "");
-
   const onSubmit = async (data: FormData) => {
     setIsSubmitting(true);
 
     try {
-      const payload = {
+      const result = await sendContactMessage({
         name: data.nombre,
         phone: data.telefono,
         email: data.email,
         subject: data.asunto,
         message: data.mensaje,
-
-        // ✅ nombres EXACTOS como tu Laravel espera
-        consent_privacy: data.aceptarPolitica, // accepted
-        consent_commercial: !!data.aceptarComercial, // boolean
-        lang, // opcional
-      };
-
-      const response = await fetch(`${API_BASE}/v1/contacto`, {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-          Accept: "application/json",
-        },
-        body: JSON.stringify(payload),
+        consent_privacy: data.aceptarPolitica,
+        consent_commercial: !!data.aceptarComercial,
+        lang,
       });
 
-      const result = await response.json().catch(() => null);
-
-      if (!response.ok) {
-        console.error("API error:", response.status, result);
-        throw new Error(result?.message || "Error al enviar el formulario");
-      }
+      if (!result?.success) throw new Error("Error al enviar el formulario");
 
       toast.success(t("contact.form.successMessage"));
       form.reset();
