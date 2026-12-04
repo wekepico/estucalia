@@ -51,7 +51,7 @@ export function organizationJsonLd(
   };
 }
 
-/** Lista de productos de una categoría. */
+/** Lista de catálogo. Los productos se consultan dentro de la categoría, sin URL propia. */
 export function productListJsonLd(
   category: any,
   products: any[] | undefined,
@@ -71,14 +71,11 @@ export function productListJsonLd(
       "@type": "ListItem",
       position: index + 1,
       item: {
-        "@type": "Product",
+        "@type": "Thing",
         name: pick(product, "name"),
         description:
           stripHtml(pick(product, "description")).slice(0, 500) || undefined,
         image: absolute(getImageUrl(product.image_url)),
-        category: pick(category, "name") || undefined,
-        brand: { "@type": "Brand", name: BRAND },
-        manufacturer: { "@id": `${SITE_URL}/#organization` },
       },
     })),
   };
