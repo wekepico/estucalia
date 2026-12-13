@@ -28,7 +28,7 @@ const missionText =
         <div className="mx-auto">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-x-16 max-sm:gap-y-8 items-center">
             {/* Text Content */}
-            <div className="">
+            <div className="max-md:text-center">
               <div dangerouslySetInnerHTML={{ __html: aboutTitle }} />
               <div dangerouslySetInnerHTML={{ __html: aboutText }} />
             </div>
