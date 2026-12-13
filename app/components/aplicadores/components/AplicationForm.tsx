@@ -152,13 +152,13 @@ export default function ApplicationForm({
     <section className="py-28">
       <Toaster position="top-right" />
       <div className="mx-auto md:px-15 sm:px-10 px-5 lg:px-20">
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-44">
+        <div className="grid grid-cols-1 gap-10 md:grid-cols-2 md:gap-16 lg:gap-44">
           {/* Left */}
           <div>
             {isHtml(titleHtml) ? (
               <div dangerouslySetInnerHTML={{ __html: titleHtml ?? "" }} />
             ) : (
-              <h2 className="text-4xl font-[600] w-[21rem] mb-3">
+              <h2 className="mb-3 w-full max-w-[21rem] break-words text-3xl font-[600] md:text-4xl">
                 {titleHtml ?? ""}
               </h2>
             )}

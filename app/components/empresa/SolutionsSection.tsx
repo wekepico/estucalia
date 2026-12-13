@@ -71,8 +71,8 @@ export default function SolutionsSection({
   }, [categoriesData]);
 
   return (
-    <section className="py-40 bg-[#F5ECEB] flex flex-col items-center justify-center">
-      <div className="mx-auto px-0 max-sm:px-2">
+    <section className="flex flex-col items-center justify-center bg-[#F5ECEB] py-16 md:py-40">
+      <div className="mx-auto max-w-full px-5 lg:px-0">
         <div className="text-center mb-16">
           <div
             className="text-3xl font-[600] mb-10"
@@ -84,7 +84,7 @@ export default function SolutionsSection({
           />
         </div>
 
-        <div className="grid items-center justify-center grid-row-3 grid-cols-3 gap-y-8 gap-x-[4rem]">
+        <div className="grid grid-cols-1 items-center gap-6 sm:grid-cols-2 md:grid-cols-3 lg:gap-x-[4rem] lg:gap-y-8">
           {list.map((item, index) => {
             // Preferir el icono del backend por slug (igual que el menú);
             // si no hay coincidencia, usar el SVG local por posición.
@@ -96,7 +96,7 @@ export default function SolutionsSection({
             return (
               <div
                 key={item.slug}
-                className="flex items-center gap-2 cursor-pointer"
+                className="flex min-w-0 cursor-pointer items-center gap-3 md:gap-2"
                 onClick={() =>
                   (window.location.href = "/categories/" + item.slug)
                 }
@@ -107,13 +107,13 @@ export default function SolutionsSection({
                     alt={item.label ?? "Categoría"}
                     width={180}
                     height={100}
-                    className="h-32 md:h-12 w-auto"
+                    className="h-12 w-auto max-w-[3.5rem] object-contain md:max-w-none"
                     style={{ width: "auto" }}
                   />
                 </div>
 
                 <div>
-                  <h3 className="text-lg font-[600] leading-[1.05]">
+                  <h3 className="break-words text-lg font-[600] leading-[1.05]">
                     {splitText(item.label ?? "")}
                   </h3>
                 </div>
