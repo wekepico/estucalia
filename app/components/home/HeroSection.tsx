@@ -14,7 +14,11 @@ export default function HeroSection() {
   const heroTitle = home?.hero?.title ?? t("home.hero.title");
   const heroDescription = home?.hero?.description ?? null;
 
-  const imageUrl = home?.hero?.image?.url || "/img/Home.jpg";
+  const fallbackImage = "/convertedImages/Home.webp";
+  const imageUrl = home?.hero?.image?.url;
+  const heroBackground = imageUrl
+    ? `url('${imageUrl}'), url('${fallbackImage}')`
+    : `url('${fallbackImage}')`;
   const imageAlt = home?.hero?.image?.alt ?? t("home.hero.imageAlt");
   const imageTitle = home?.hero?.image?.title ?? undefined;
 
@@ -42,15 +46,15 @@ export default function HeroSection() {
   // Mantengo tu lógica mounted para evitar mismatches
   if (!mounted) {
     return (
-      <section className="relative h-[60vh] w-full">
+      <section className="estucalia-brand-hero estucalia-home-hero relative h-[60vh] w-full">
         <div
           className="absolute inset-0 bg-cover bg-center sm:bg-fixed"
-          style={{ backgroundImage: `url('${imageUrl}')` }}
+          style={{ backgroundImage: heroBackground }}
           role="img"
           aria-label={imageAlt}
           title={imageTitle}
         />
-        <div className="absolute inset-0 bg-black/30" />
+        <div className="estucalia-hero-shade pointer-events-none absolute inset-0" />
         <div className="relative h-full flex justify-center items-center">
           {Content}
         </div>
@@ -59,15 +63,15 @@ export default function HeroSection() {
   }
 
   return (
-    <section className="relative h-[60vh] w-full">
+    <section className="estucalia-brand-hero estucalia-home-hero relative h-[60vh] w-full">
       <div
         className="absolute inset-0 bg-cover bg-center sm:bg-fixed"
-        style={{ backgroundImage: `url('${imageUrl}')` }}
+        style={{ backgroundImage: heroBackground }}
         role="img"
         aria-label={imageAlt}
         title={imageTitle}
       />
-      <div className="absolute inset-0 bg-black/30" />
+      <div className="estucalia-hero-shade pointer-events-none absolute inset-0" />
       <div className="relative h-full flex justify-center items-center">
         {Content}
       </div>
