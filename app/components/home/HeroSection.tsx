@@ -18,10 +18,13 @@ export default function HeroSection() {
   const imageAlt = home?.hero?.image?.alt ?? t("home.hero.imageAlt");
   const imageTitle = home?.hero?.image?.title ?? undefined;
 
+  // El CMS puede entregar un H1 completo; no debe quedar anidado en otro H1.
+  const HeroHeading = /<h1(?:\s|>)/i.test(heroTitle) ? "div" : "h1";
+
   const Content = (
     <div className="container flex flex-col items-center justify-center px-4">
       {/* Título (igual a tu estructura visual: H1 centrado) */}
-      <h1
+      <HeroHeading
         className="text-white text-3xl text-center font-[600] md:text-4xl xl:text-5xl max-w-3xl leading-tight mt-8 md:mt-0"
         dangerouslySetInnerHTML={{ __html: heroTitle }}
       />
