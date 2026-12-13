@@ -220,7 +220,7 @@ export default function ProductCategoryPage({ category, backendData }: ProductCa
           <div className="flex flex-col gap-10">
             {/* Product carousel */}
             {productos.length > 0 ? (
-              <div className="flex max-sm:flex-wrap gap-6">
+              <div className="flex flex-wrap gap-6">
                 {productos.map((producto: any, index: number) => (
                   <ProductCard
                     key={index}
