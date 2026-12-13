@@ -25,8 +25,8 @@ export default function ConstructoresArquitectosPage() {
   return (
     <section className="bg-white">
       {/* Title */}
-      <div className="w-full h-72 md:px-15 sm:px-10 px-5 lg:px-10 py-10 text-5xl font-[600] text-left items-end flex bg-[#ffffff] text-black">
-        <h1 className="w-[37rem]">
+      <div className="w-full h-72 md:px-15 sm:px-10 px-5 lg:px-10 py-10 text-3xl font-[600] text-left md:text-5xl items-end flex bg-[#ffffff] text-black">
+        <h1 className="min-w-0 max-w-full break-words md:w-[37rem]">
           <span dangerouslySetInnerHTML={{ __html: heroTitle }} />
         </h1>
       </div>

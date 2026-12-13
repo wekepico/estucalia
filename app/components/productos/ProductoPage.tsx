@@ -166,10 +166,10 @@ export default function ProductCategoryPage({ category, backendData }: ProductCa
         </section>
 
         {/* Applications / Finishes */}
-        <section className="flex gap-12">
+        <section className="flex flex-col gap-8 lg:flex-row lg:gap-12">
           {/* Aplicaciones */}
           {aplicaciones.length > 0 && (
-            <div className="mr-20">
+            <div className="min-w-0 lg:mr-20">
               <h2 className="font-[600] text-xl mb-4">
                 {t("productsSection.applications")}
               </h2>
@@ -185,14 +185,14 @@ export default function ProductCategoryPage({ category, backendData }: ProductCa
           {category?.acabados &&
             Array.isArray(category.acabados) &&
             category.acabados.length > 0 && (
-              <div>
+              <div className="min-w-0">
                 <h2 className="font-[600] text-xl mb-4 ">
                   {t("productsSection.finishes")}
                 </h2>
                 <div className="flex flex-wrap gap-8">
                   {category.acabados.map((acabado: any, index: number) => (
-                    <div key={index} className="flex flex-col items-start">
-                      <h3 className="text-lg">{acabado?.nombre || ""}</h3>
+                    <div key={index} className="flex max-w-full flex-col items-start">
+                      <h3 className="break-words text-lg">{acabado?.nombre || ""}</h3>
                       <Image
                         alt={acabado?.nombre || ""}
                         src={acabado?.imagen || "/img/default.jpg"}
@@ -203,7 +203,7 @@ export default function ProductCategoryPage({ category, backendData }: ProductCa
                             : 200
                         }
                         height={160}
-                        className="bg-gray-200"
+                        className="h-auto max-w-full bg-gray-200"
                       />
                     </div>
                   ))}
@@ -220,7 +220,7 @@ export default function ProductCategoryPage({ category, backendData }: ProductCa
           <div className="flex flex-col gap-10">
             {/* Product carousel */}
             {productos.length > 0 ? (
-              <div className="flex max-sm:flex-wrap gap-6">
+              <div className="flex flex-wrap gap-6">
                 {productos.map((producto: any, index: number) => (
                   <ProductCard
                     key={index}

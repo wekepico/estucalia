@@ -110,21 +110,24 @@ export default function InspirationPage() {
 
       <section className="bg-white">
         {/* Header */}
-        <div className="w-full h-72 md:px-15 sm:px-10 px-5 lg:px-20 pt-20 pb-16 text-5xl font-[600] text-left items-end flex bg-[#ffffff] text-black">
-          <div dangerouslySetInnerHTML={{ __html: titleHtml }} />
+        <div className="w-full h-72 md:px-15 sm:px-10 px-5 lg:px-20 pt-20 pb-16 text-3xl md:text-5xl font-[600] text-left items-end flex bg-[#ffffff] text-black">
+          <div
+            className="min-w-0 max-w-full break-words [&_h1]:max-w-full"
+            dangerouslySetInnerHTML={{ __html: titleHtml }}
+          />
         </div>
 
         {/* Grid */}
-        <div className="md:px-15 sm:px-10 px-5 lg:px-20 grid grid-cols-4 auto-rows-[400px] grid-flow-dense pb-28 gap-4">
+        <div className="md:px-15 sm:px-10 px-5 lg:px-20 grid grid-cols-1 auto-rows-[240px] md:grid-cols-4 md:auto-rows-[400px] grid-flow-dense pb-28 gap-4">
           {viewItems.map((image, index) => {
             const sizeClass =
               image.size === "large"
-                ? "col-span-2 row-span-2"
+                ? "md:col-span-2 md:row-span-2"
                 : image.size === "full"
-                  ? "col-span-4 row-span-2"
+                  ? "md:col-span-4 md:row-span-2"
                   : image.size === "medium"
-                    ? "col-span-2 row-span-1"
-                    : "col-span-1 row-span-1";
+                    ? "md:col-span-2"
+                    : "";
 
             return (
               <div

@@ -50,6 +50,14 @@ export default function ClientNavigation() {
   const { data: applicationsData } = useApplications();
   const { data: categoriesData } = useCategories();
 
+  const mobileLabels = {
+    es: { open: "Abrir menú", close: "Cerrar menú" },
+    en: { open: "Open menu", close: "Close menu" },
+    fr: { open: "Ouvrir le menu", close: "Fermer le menu" },
+  }[language];
+  const mobileHref = (href: string) =>
+    language === "es" ? href : `${href}?lang=${language}`;
+
   const toggleSidebar = () => {
     setIsOpen(!isOpen);
     setOpenMobileSubmenus([]); // Reset submenus al abrir/cerrar sidebar
@@ -364,7 +372,12 @@ export default function ClientNavigation() {
             </div>
             {/* Mobile: idioma a la derecha, junto al menú */}
             <div className="flex items-center justify-start gap-2 lg:hidden w-full">
-              <Button onClick={toggleSidebar}>
+              <Button
+                onClick={toggleSidebar}
+                aria-label={isOpen ? mobileLabels.close : mobileLabels.open}
+                aria-expanded={isOpen}
+                aria-controls="mobile-navigation"
+              >
                 {isOpen ? <X /> : <Menu />}
               </Button>
             </div>
@@ -511,15 +524,17 @@ export default function ClientNavigation() {
         )}
 
         <div
-          className={`fixed top-0 left-0 h-full overflow-auto w-64 bg-black transform ${
-            isOpen ? "translate-x-0" : "-translate-x-full"
-          } transition-transform duration-300 ease-in-out lg:hidden z-50`}
+          id="mobile-navigation"
+          className={`fixed left-0 top-0 z-50 h-full max-h-[100dvh] w-64 max-w-full overflow-y-auto overscroll-contain bg-black transition-transform duration-300 ease-in-out lg:hidden ${
+            isOpen ? "visible translate-x-0" : "invisible -translate-x-full"
+          }`}
         >
           <div className="flex justify-end p-4">
             <Button
               variant="outline"
               className="text-white rounded-full"
               onClick={toggleSidebar}
+              aria-label={mobileLabels.close}
             >
               <X />
             </Button>
@@ -535,10 +550,8 @@ export default function ClientNavigation() {
                     {companyLinks.map((link, index) => (
                       <li key={index}>
                         <Link
-                          href={link.href}
-                          onClick={(e: React.MouseEvent<HTMLElement>) =>
-                            handleLinkClick(e, link.href)
-                          }
+                          href={mobileHref(link.href)}
+                          onClick={() => setIsOpen(false)}
                         >
                           {link.label}
                         </Link>
@@ -550,53 +563,45 @@ export default function ClientNavigation() {
                 {menuLinks.map((link, index) => (
                   <NavigationMenuItem key={index} className="w-full">
                     <div className="flex items-center justify-between w-full">
-                      <Link
-                        href={link.href}
-                        onClick={(e: React.MouseEvent<HTMLElement>) => {
-                          e.preventDefault();
-                          if (link.submenu.length === 0) {
-                            handleLinkClick(e, link.href);
-                          } else {
-                            toggleMobileSubmenu(index);
-                          }
-                        }}
-                        className="text-white hover:border-b pb-1 hover:border-white transition-colors"
-                      >
-                        {t(link.label)}
-                      </Link>
-                      {link.submenu.length > 0 && (
+                      {link.submenu.length > 0 ? (
                         <button
+                          type="button"
                           onClick={() => toggleMobileSubmenu(index)}
-                          className="text-white ml-2"
+                          aria-expanded={isMobileSubmenuOpen(index)}
+                          aria-controls={`mobile-submenu-${index}`}
+                          className="flex min-h-[44px] w-full items-center justify-between gap-2 text-left text-white"
                         >
+                          {t(link.label)}
                           {isMobileSubmenuOpen(index) ? (
-                            <ChevronUp size={20} />
+                            <ChevronUp size={20} aria-hidden="true" />
                           ) : (
-                            <ChevronDown size={20} />
+                            <ChevronDown size={20} aria-hidden="true" />
                           )}
                         </button>
+                      ) : (
+                        <Link
+                          href={mobileHref(link.href)}
+                          onClick={() => setIsOpen(false)}
+                          className="flex min-h-[44px] items-center text-white"
+                        >
+                          {t(link.label)}
+                        </Link>
                       )}
                     </div>
                     {link.submenu.length > 0 && (
                       <div
-                        className={`ml-4 overflow-hidden transition-all duration-300 ease-in-out ${
-                          isMobileSubmenuOpen(index) ? "max-h-96" : "max-h-0"
-                        }`}
+                        id={`mobile-submenu-${index}`}
+                        className="ml-4"
+                        hidden={!isMobileSubmenuOpen(index)}
                       >
                         <ul className="space-y-2 py-2">
                           {link.submenu.map((subItem, subIndex) => (
                             <li key={subIndex}>
                               <Link
-                                href={`${link.href}/${subItem.href}`.replace(
-                                  /\/$/,
-                                  "",
+                                href={mobileHref(
+                                  `${link.href}/${subItem.href}`.replace(/\/$/, ""),
                                 )}
-                                onClick={(e: React.MouseEvent<HTMLElement>) =>
-                                  handleLinkClick(
-                                    e,
-                                    `${link.href}/${subItem.href}`,
-                                  )
-                                }
+                                onClick={() => setIsOpen(false)}
                                 className="text-white text-sm block py-1 hover:underline transition-colors duration-200"
                               >
                                 {subItem.label}
