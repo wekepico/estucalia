@@ -42,7 +42,7 @@ const missionText =
                 href={presentationUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="mt-6 inline-flex min-h-11 max-w-full items-center justify-center rounded-full border border-black px-5 py-2 text-sm font-medium leading-snug text-black transition-colors hover:bg-black hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-black"
+                className="mt-6 inline-flex min-h-11 max-w-full items-center justify-center rounded-none border border-black px-5 py-2 text-sm font-medium leading-snug text-black transition-colors hover:bg-black hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-black"
               >
                 {language === 'en' || language === 'fr'
                   ? presentationLabels[language]
