@@ -14,7 +14,11 @@ export default function HeroSection() {
   const heroTitle = home?.hero?.title ?? t("home.hero.title");
   const heroDescription = home?.hero?.description ?? null;
 
-  const imageUrl = home?.hero?.image?.url || "/img/Home.jpg";
+  const fallbackImage = "/convertedImages/Home.webp";
+  const imageUrl = home?.hero?.image?.url;
+  const heroBackground = imageUrl
+    ? `url('${imageUrl}'), url('${fallbackImage}')`
+    : `url('${fallbackImage}')`;
   const imageAlt = home?.hero?.image?.alt ?? t("home.hero.imageAlt");
   const imageTitle = home?.hero?.image?.title ?? undefined;
 
@@ -45,7 +49,7 @@ export default function HeroSection() {
       <section className="estucalia-brand-hero estucalia-home-hero relative h-[60vh] w-full">
         <div
           className="absolute inset-0 bg-cover bg-center sm:bg-fixed"
-          style={{ backgroundImage: `url('${imageUrl}')` }}
+          style={{ backgroundImage: heroBackground }}
           role="img"
           aria-label={imageAlt}
           title={imageTitle}
@@ -62,7 +66,7 @@ export default function HeroSection() {
     <section className="estucalia-brand-hero estucalia-home-hero relative h-[60vh] w-full">
       <div
         className="absolute inset-0 bg-cover bg-center sm:bg-fixed"
-        style={{ backgroundImage: `url('${imageUrl}')` }}
+        style={{ backgroundImage: heroBackground }}
         role="img"
         aria-label={imageAlt}
         title={imageTitle}
