@@ -39,6 +39,7 @@ export default function ClientNavigation() {
   const { t, language } = useLanguage();
   const router = useRouter();
   const pathname = usePathname();
+  const usesNewBrand = pathname === "/" || pathname === "/empresa";
   const [isOpen, setIsOpen] = useState(false);
   const [hoveredMenu, setHoveredMenu] = useState<string | null>(null);
   const [hoveredLink, setHoveredLink] = useState<string | null>(null);
@@ -348,7 +349,7 @@ export default function ClientNavigation() {
     <>
       <header
         onClick={() => setHoveredMenu(null)}
-        className={`w-full bg-black fixed z-50 `}
+        className={`w-full bg-black fixed z-50 ${usesNewBrand ? "estucalia-brand-header" : ""}`}
       >
         <div className="relative font-[600] max-w-[240rem] text-lg mx-auto">
           <div className="flex justify-between items-center border-gray-500 md:px-15 sm:px-10 px-5 lg:px-20 py-6">
@@ -357,10 +358,10 @@ export default function ClientNavigation() {
             <div className="absolute left-1/2 transform -translate-x-1/2">
               <Link href="/" className="block">
                 <Image
-                  src="/img/logo.png"
+                  src={usesNewBrand ? "/img/branding/estucalia-blanco.png" : "/img/logo.png"}
                   alt={t("navigation.homeLink")}
-                  width={180}
-                  height={100}
+                  width={usesNewBrand ? 251 : 180}
+                  height={usesNewBrand ? 72 : 100}
                   className="h-10 w-auto"
                 />
               </Link>

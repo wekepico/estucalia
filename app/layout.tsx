@@ -148,7 +148,7 @@ export default async function RootLayout({
           <LanguageProvider>
             <HydrationBoundary state={dehydrate(queryClient)}>
             <ClientNavigation />
-            <div className="max-w-[240rem] pt-28 mx-auto tracking-tight">
+            <div className="estucalia-page-shell max-w-[240rem] pt-28 mx-auto tracking-tight">
               {children}
             </div>
             <Footer />

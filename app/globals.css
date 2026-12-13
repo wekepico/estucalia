@@ -110,3 +110,117 @@
 .attachment__caption {
   display: none !important;
 }
+/* Identidad visual aprobada para Inicio y Empresa. */
+:root {
+  --estucalia-anthracite: #1e2328;
+  --estucalia-wine: #862633;
+  --estucalia-blush: #f0e5e8;
+}
+
+.estucalia-brand-header {
+  background: var(--estucalia-anthracite);
+  box-shadow: inset 0 -2px var(--estucalia-wine);
+}
+
+.estucalia-brand-header #mobile-navigation {
+  background: var(--estucalia-anthracite);
+}
+
+.estucalia-brand-header button[aria-controls="mobile-navigation"] {
+  background: #2b3036;
+  color: #fff;
+}
+
+.estucalia-brand-header button[aria-controls="mobile-navigation"]:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 3px;
+}
+
+.estucalia-brand-header nav > div[style*="backdrop"],
+.estucalia-brand-header nav > div[class*="backdrop-blur"] {
+  background: rgb(30 35 40 / 93%) !important;
+}
+
+.estucalia-brand-hero .estucalia-hero-shade {
+  background: rgb(20 25 30 / 19%);
+}
+
+.estucalia-company-hero .estucalia-hero-shade {
+  background: rgb(20 25 30 / 22%);
+}
+
+.estucalia-company-hero video {
+  object-position: center 45%;
+}
+
+.estucalia-brand-hero h1 {
+  text-wrap: balance;
+  text-shadow: 0 2px 9px rgb(0 0 0 / 90%), 0 0 24px rgb(0 0 0 / 58%);
+}
+
+.estucalia-company-hero h1 {
+  width: min(100%, 56rem);
+  margin-inline: auto;
+}
+
+.estucalia-brand-statement {
+  background: var(--estucalia-blush);
+  color: var(--estucalia-anthracite);
+  padding-block: 36px;
+}
+
+.estucalia-brand-home .estucalia-brand-cta,
+body:has(.estucalia-brand-about) .estucalia-brand-cta {
+  background: var(--estucalia-wine);
+  border-color: var(--estucalia-wine);
+  color: #fff;
+}
+
+.estucalia-brand-home .estucalia-brand-cta:hover,
+body:has(.estucalia-brand-about) .estucalia-brand-cta:hover {
+  background: #6a1e29;
+}
+
+.estucalia-brand-finishes [role="tab"][aria-selected="true"] {
+  border-color: var(--estucalia-wine);
+  color: var(--estucalia-wine);
+}
+
+.estucalia-finish-card > :first-child {
+  background: #f8f7f6;
+  border-top: 2px solid var(--estucalia-wine);
+}
+
+.estucalia-about-heading::after {
+  content: "";
+  display: block;
+  width: 28px;
+  height: 2px;
+  margin: 12px auto 16px;
+  background: var(--estucalia-wine);
+}
+
+@media (max-width: 767px) {
+  body:has(.estucalia-brand-header) > .estucalia-page-shell {
+    padding-top: 85px;
+  }
+
+  .estucalia-brand-hero {
+    height: min(440px, 60vh);
+    height: clamp(300px, 50svh, 440px);
+  }
+
+  .estucalia-brand-hero h1 {
+    width: auto;
+    max-width: 24rem;
+    margin: 0 auto;
+    padding-inline: 6px;
+    font-size: 30px;
+    line-height: 1.07;
+  }
+
+  .estucalia-brand-statement {
+    min-height: 145px;
+    padding-block: 25px;
+  }
+}

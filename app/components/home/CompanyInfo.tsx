@@ -12,7 +12,7 @@ export default function CompanyInfo() {
   const description = home?.about?.description ?? t("home.company.description");
 
   return (
-    <section className="min-h-[300px] flex items-center bg-white">
+    <section className="estucalia-brand-statement min-h-[300px] flex items-center bg-white">
       <div className="container mx-auto px-4 text-center">
         <div className="mb-4">
           <div dangerouslySetInnerHTML={{ __html: title }} />

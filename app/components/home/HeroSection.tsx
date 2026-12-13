@@ -42,7 +42,7 @@ export default function HeroSection() {
   // Mantengo tu lógica mounted para evitar mismatches
   if (!mounted) {
     return (
-      <section className="relative h-[60vh] w-full">
+      <section className="estucalia-brand-hero estucalia-home-hero relative h-[60vh] w-full">
         <div
           className="absolute inset-0 bg-cover bg-center sm:bg-fixed"
           style={{ backgroundImage: `url('${imageUrl}')` }}
@@ -50,7 +50,7 @@ export default function HeroSection() {
           aria-label={imageAlt}
           title={imageTitle}
         />
-        <div className="absolute inset-0 bg-black/30" />
+        <div className="estucalia-hero-shade pointer-events-none absolute inset-0" />
         <div className="relative h-full flex justify-center items-center">
           {Content}
         </div>
@@ -59,7 +59,7 @@ export default function HeroSection() {
   }
 
   return (
-    <section className="relative h-[60vh] w-full">
+    <section className="estucalia-brand-hero estucalia-home-hero relative h-[60vh] w-full">
       <div
         className="absolute inset-0 bg-cover bg-center sm:bg-fixed"
         style={{ backgroundImage: `url('${imageUrl}')` }}
@@ -67,7 +67,7 @@ export default function HeroSection() {
         aria-label={imageAlt}
         title={imageTitle}
       />
-      <div className="absolute inset-0 bg-black/30" />
+      <div className="estucalia-hero-shade pointer-events-none absolute inset-0" />
       <div className="relative h-full flex justify-center items-center">
         {Content}
       </div>

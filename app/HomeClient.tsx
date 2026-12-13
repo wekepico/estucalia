@@ -20,7 +20,7 @@ export default function HomeClient() {
   }, [language]);
 
   return (
-    <main className="min-h-screen bg-white">
+    <main className="estucalia-brand-home min-h-screen bg-white">
       <HeroSection />
       <CompanyInfo />
       <ProjectHelpSection />

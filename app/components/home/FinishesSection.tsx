@@ -136,7 +136,7 @@ export default function FinishesSection() {
 
   if (loading) {
     return (
-      <section className="py-8 md:py-16 md:px-15 sm:px-10 px-5 lg:px-20 bg-white">
+      <section className="estucalia-brand-finishes py-8 md:py-16 md:px-15 sm:px-10 px-5 lg:px-20 bg-white">
         <div className="mx-auto flex items-center gap-3">
           <Loader className="animate-spin" width={22} height={22} />
           <span>Loading...</span>
@@ -148,7 +148,7 @@ export default function FinishesSection() {
   if (!selectedFinish) return null;
 
   return (
-    <section className="py-8 md:py-16 md:px-15 sm:px-10 px-5 lg:px-20 bg-white">
+    <section className="estucalia-brand-finishes py-8 md:py-16 md:px-15 sm:px-10 px-5 lg:px-20 bg-white">
       <div className="mx-auto">
         <h2 className="text-xl md:text-2xl font-[600] mb-4">
           {t("home.finishes.title")}
@@ -211,7 +211,7 @@ export default function FinishesSection() {
               MorteroMonocapa;
 
             return (
-              <div key={slug}>
+              <div className="estucalia-finish-card" key={slug}>
                 <ProductCard id={slug} icon={icon} name={name} />
               </div>
             );

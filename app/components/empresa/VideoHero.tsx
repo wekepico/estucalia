@@ -14,14 +14,12 @@ export default function VideoHero() {
   const videoUrl =
     empresa?.hero.video_url ||
     "https://uploads.innet.es/videos-estucalia/exterior.mp4";
-  const poster =
-    empresa?.hero.image ||
-    "https://images.unsplash.com/photo-1590574744313-91d6e3ce9a52?auto=format&fit=crop&q=80";
+  const poster = "/img/branding/estucalia-empresa.jpg";
 
   return (
-    <section className="relative h-[700px] w-full">
+    <section className="estucalia-brand-hero estucalia-company-hero relative h-[700px] w-full overflow-hidden">
       {/* Video Background */}
-      <div className="absolute inset-0 z-0" style={{ height: "100vh" }}>
+      <div className="absolute inset-0 z-0">
         <video
           className="w-full h-full object-cover"
           autoPlay
@@ -34,6 +32,8 @@ export default function VideoHero() {
           {t("common.videoNotSupported")}
         </video>
       </div>
+
+      <div className="estucalia-hero-shade pointer-events-none absolute inset-0" />
 
       {/* Content Overlay */}
       <div className="relative h-full flex items-center justify-center text-center">
