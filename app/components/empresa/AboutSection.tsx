@@ -8,6 +8,13 @@ import { useEmpresa } from '@/lib/data-hooks/useEmpresa';
 import Creatividad from '../../../public/img/creatividad-img.png'
 
 
+const presentationUrl = 'https://apiestucalia.innet.es/storage/files/Presentacion-Estucalia-Group-ES-web.pdf';
+const presentationLabels = {
+  es: 'Descargar presentación (PDF)',
+  en: 'Download company presentation (PDF in Spanish)',
+  fr: 'Télécharger la présentation (PDF en espagnol)',
+};
+
 export default function AboutSection() {
   const { t, language } = useLanguage();
 const { data: empresa } = useEmpresa();
@@ -31,6 +38,16 @@ const missionText =
             <div className="text-center">
               <div className="estucalia-about-heading" dangerouslySetInnerHTML={{ __html: aboutTitle }} />
               <div dangerouslySetInnerHTML={{ __html: aboutText }} />
+              <a
+                href={presentationUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-6 inline-flex min-h-11 max-w-full items-center justify-center rounded-full border border-black px-5 py-2 text-sm font-medium leading-snug text-black transition-colors hover:bg-black hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-black"
+              >
+                {language === 'en' || language === 'fr'
+                  ? presentationLabels[language]
+                  : presentationLabels.es}
+              </a>
             </div>
 
             {/* Illustration */}
