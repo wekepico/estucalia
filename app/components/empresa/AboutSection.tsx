@@ -24,7 +24,7 @@ const missionText =
   return (
     <div>
       {/* Top Section */}
-      <section className="relative md:px-15 sm:px-10 px-5 lg:px-20 bg-white">
+      <section className="relative md:px-15 sm:px-10 px-5 pt-8 md:pt-0 lg:px-20 bg-white">
         <div className="mx-auto">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-x-16 max-sm:gap-y-8 items-center">
             {/* Text Content */}
