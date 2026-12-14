@@ -12,8 +12,10 @@ export default function CertificationsSection() {
   const { data: empresa } = useEmpresa();
 
   const certsTitle = empresa?.certs?.title || t("company.certifications.title");
-  const certsText =
-    empresa?.certs?.text || t("company.certifications.description");
+  // El CMS aún puede devolver la antigua referencia del certificado de AENOR.
+  const certsText = (
+    empresa?.certs?.text || t("company.certifications.description")
+  ).replaceAll("UNE-EN ISO 9001/2000", "ISO 9001:2015");
 
   const ctaText =
     empresa?.certs?.cta_text || t("company.certifications.button");
