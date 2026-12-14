@@ -386,7 +386,7 @@ export default function ClientNavigation() {
               <DropdownIdioma />
             </div>
           </div>
-          <div className="h-[1px] bg-gray-500 md:mx-15 sm:mx-10 mx-5 lg:mx-20"></div>
+          <div aria-hidden="true" className="h-[1px]"></div>
 
           <nav
             ref={headerRef}
