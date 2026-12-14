@@ -197,7 +197,8 @@ body:has(.estucalia-brand-about) .estucalia-brand-cta:hover {
   background: #6a1e29;
 }
 
-.estucalia-brand-finishes [role="tab"][aria-selected="true"] {
+.estucalia-brand-finishes [role="tab"][aria-selected="true"],
+.estucalia-application-tab[aria-selected="true"] {
   border-color: var(--estucalia-wine);
   color: var(--estucalia-wine);
 }
