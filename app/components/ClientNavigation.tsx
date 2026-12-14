@@ -352,7 +352,7 @@ export default function ClientNavigation() {
         className={`w-full bg-black fixed z-50 ${usesNewBrand ? "estucalia-brand-header" : ""}`}
       >
         <div className="relative font-[600] max-w-[240rem] text-lg mx-auto">
-          <div className="flex justify-between items-center border-gray-500 md:px-15 sm:px-10 px-5 lg:px-20 py-6">
+          <div className="flex justify-between items-center border-gray-500 bg-[var(--estucalia-wine)] md:px-15 sm:px-10 px-5 lg:px-20 py-6">
             <DropdownEmpresa />
 
             <div className="absolute left-1/2 transform -translate-x-1/2">

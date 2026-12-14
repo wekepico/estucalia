@@ -135,14 +135,14 @@ export default function AplicationSection() {
   return (
     <section className="py-16 md:py-32 md:px-15 sm:px-10 px-5 lg:px-20 bg-white">
       <div className="mx-auto">
-        <h2 className="text-2xl font-[600] mb-4 md:mb-6">
+        <h2 className="text-2xl font-[600] mb-4">
           {t("home.applications.title")}
         </h2>
 
         <div className="flex flex-col md:flex-row gap-4 items-start md:items-center justify-between">
           {/* Tabs = Applications */}
-          <ScrollArea className="w-full whitespace-nowrap mb-4">
-            <div className="flex space-x-4 md:space-x-9 pb-2" role="tablist">
+          <ScrollArea className="w-full min-w-0 self-start whitespace-nowrap mb-4">
+            <div className="flex space-x-4 md:space-x-8 pb-2" role="tablist">
               {(applications.length ? applications : []).map((app) => {
                 const label = appLabel(app);
                 return (
@@ -151,7 +151,7 @@ export default function AplicationSection() {
                     role="tab"
                     aria-selected={selectedAppSlug === app.slug}
                     onClick={() => setSelectedAppSlug(app.slug)}
-                    className={`text-[1rem] p-0 pb-1 transition-colors ${
+                    className={`estucalia-application-tab text-base md:text-xl p-0 pb-1 transition-colors ${
                       selectedAppSlug === app.slug
                         ? "border-b-2 border-black font-medium"
                         : "hover:border-b hover:border-gray-400"
