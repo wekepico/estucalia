@@ -53,7 +53,7 @@ export default function ProjectHelpSection() {
               <Button
                 variant="outline"
                 onClick={() => (window.location.href = buttonUrl)}
-                className="estucalia-brand-cta relative rounded-none border border-[#6b7280] bg-transparent px-8 pr-14 h-12 text-[14px] font-medium text-[#111] hover:bg-white/30"
+                className="relative rounded-none border border-[var(--estucalia-wine)] bg-[var(--estucalia-wine)] px-8 pr-14 h-12 text-[14px] font-medium text-white hover:border-black hover:bg-black hover:text-white"
               >
                 <span dangerouslySetInnerHTML={{ __html: buttonText }} />
                 <span className="absolute right-4 top-1/2 -translate-y-1/2">
