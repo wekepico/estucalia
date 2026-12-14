@@ -121,15 +121,6 @@
   background: var(--estucalia-anthracite);
 }
 
-.estucalia-brand-header::after {
-  content: "";
-  position: absolute;
-  inset: auto 0 0;
-  height: 2px;
-  pointer-events: none;
-  background: var(--estucalia-wine);
-}
-
 .estucalia-brand-header > div > nav {
   background: var(--estucalia-anthracite);
 }
