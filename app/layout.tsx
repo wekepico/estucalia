@@ -17,7 +17,7 @@ import {
 import { unstable_cache } from "next/cache";
 import JsonLd from "./components/seo/JsonLd";
 import { BACKEND_CACHE_REVALIDATE } from "@/lib/revalidate";
-import { SeoLang, toSeoLang } from "@/lib/seo";
+import { SeoLang, SOCIAL_FALLBACK_IMAGE, toSeoLang } from "@/lib/seo";
 import { organizationJsonLd } from "@/lib/structuredData";
 import { getFooterData } from "@/services/footerService";
 import { getCategories } from "@/services/categoriesService";
@@ -44,14 +44,7 @@ export const metadata: Metadata = {
     title: "Grupo Estucalia",
     description:
       "Más de 25 años desarrollando y fabricando morteros de alta gama.",
-    images: [
-      {
-        url: "/og-image-default.jpg",
-        width: 1200,
-        height: 630,
-        alt: "Grupo Estucalia",
-      },
-    ],
+    images: [SOCIAL_FALLBACK_IMAGE],
     type: "website",
     locale: "es_ES",
     siteName: "Grupo Estucalia",
@@ -61,7 +54,7 @@ export const metadata: Metadata = {
     title: "Grupo Estucalia",
     description:
       "Más de 25 años desarrollando y fabricando morteros de alta gama.",
-    images: ["/twitter-image-default.jpg"],
+    images: [SOCIAL_FALLBACK_IMAGE.url],
   },
 };
 

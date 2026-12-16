@@ -13,6 +13,7 @@
 
 import type { Metadata, ResolvingMetadata } from "next";
 import { notFound } from "next/navigation";
+import { withRasterSocialImages } from "@/lib/seo";
 
 export const dynamic = "force-dynamic";
 
@@ -80,7 +81,8 @@ export async function generateMetadata(
 ): Promise<Metadata> {
   const r = await cargar(props.params.slug);
   if (!r?.mod.generateMetadata) return {};
-  return r.mod.generateMetadata({ ...props, params: r.params }, parent);
+  const metadata = await r.mod.generateMetadata({ ...props, params: r.params }, parent);
+  return withRasterSocialImages(metadata);
 }
 
 export default async function PaginaSimple(props: Props) {
