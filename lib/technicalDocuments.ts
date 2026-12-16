@@ -53,7 +53,6 @@ export function productDocumentPath(
   if (declaration === MONOCAPA) return coveredMonocapa.has(slug) ? declaration : null;
   if (declaration === CEMENTOS_COLA) return coveredCementosCola.has(slug) ? declaration : null;
   if (declaration === KOLATHERM_ELITE_PLUS) return slug === "kolatherm-elite-plus" ? declaration : null;
-  if (urls.some((url) => fileName(url) === "dit-plus-espanol.pdf")) return null;
   if (
     slug === "eurotint-tinte-natural" &&
     urls.some((url) => fileName(url) === "eurosol desmoldeante.pdf")
