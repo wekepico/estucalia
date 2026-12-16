@@ -59,25 +59,36 @@ export interface CertificationsDocumentationData {
   } | null;
 }
 
+const LEGACY_MONOCAPA_KEY = "declaracion-conformidad-estucalia-morteros";
+const LEGACY_MONOCAPA = "/files/Declaracion.conformidad.morteros.monocapa_grupo.estucalia.pdf";
+
 const officialTitles = {
-  es: ["Declaración de conformidad · Morteros monocapa", "Declaración de conformidad · Cementos cola", "Declaración de prestaciones · KOLATHERM® ÉLITE PLUS"],
-  fr: ["Déclaration de conformité · Enduits monocouches", "Déclaration de conformité · Mortiers-colles", "Déclaration des performances · KOLATHERM® ÉLITE PLUS"],
-  en: ["Declaration of conformity · One-coat renders", "Declaration of conformity · Cementitious adhesives", "Declaration of performance · KOLATHERM® ÉLITE PLUS"],
+  es: ["Declaración de conformidad · Morteros monocapa", "Declaración de conformidad · Cementos cola", "Declaración conformidad Estucalia Morteros", "Declaración de prestaciones · KOLATHERM® ÉLITE PLUS"],
+  fr: ["Déclaration de conformité · Enduits monocouches", "Déclaration de conformité · Mortiers-colles", "Déclaration de conformité – Estucalia Morteros", "Déclaration des performances · KOLATHERM® ÉLITE PLUS"],
+  en: ["Declaration of conformity · One-coat renders", "Declaration of conformity · Cementitious adhesives", "Declaration of conformity – Estucalia Morteros", "Declaration of performance · KOLATHERM® ÉLITE PLUS"],
 };
 
 function normalizeDocuments(
   raw: CertificationsDocumentationApiResponse["data"]["documents"] = [],
   lang: Lang,
 ): CertificationsDocumentationData["documents"] {
-  const official = [MONOCAPA, CEMENTOS_COLA, KOLATHERM_ELITE_PLUS].map((path, index) => ({
-    key: path.split("/").pop()!.replace(/\.pdf$/, ""),
+  const official = [
+    ["declaracion-conformidad-morteros-monocapa", MONOCAPA],
+    ["declaracion-conformidad-cementos-cola", CEMENTOS_COLA],
+    [LEGACY_MONOCAPA_KEY, LEGACY_MONOCAPA],
+    ["declaracion-prestaciones-kolatherm-elite-plus", KOLATHERM_ELITE_PLUS],
+  ].map(([key, path], index) => ({
+    key,
     title: officialTitles[lang][index],
     file: { url: path, path },
     downloadUrl: path,
   }));
   const mapped = new Set<string>();
   const documents = raw.flatMap<CertificationsDocumentationData["documents"][number]>((doc, index) => {
-    const path = declarationPath(doc?.key, doc?.file?.path, doc?.file?.url, doc?.downloadUrl);
+    // El CMS enumera esta tarjeta por separado, aunque el PDF sea el mismo.
+    const path = doc?.key === LEGACY_MONOCAPA_KEY
+      ? LEGACY_MONOCAPA
+      : declarationPath(doc?.key, doc?.file?.path, doc?.file?.url, doc?.downloadUrl);
     const replacement = official.find((item) => item.downloadUrl === path);
     if (replacement) {
       if (mapped.has(replacement.downloadUrl)) return [];
