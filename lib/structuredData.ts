@@ -30,7 +30,7 @@ export function organizationJsonLd(
     "@id": `${SITE_URL}/#organization`,
     name: BRAND,
     url: SITE_URL,
-    logo: absolute(footer?.logo || "/img/logo.png"),
+    logo: absolute("/img/branding/estucalia-vertical.svg"),
     email: footer?.contact?.email || undefined,
     telephone: phones[0],
     address: address?.line

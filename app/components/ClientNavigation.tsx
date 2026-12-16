@@ -358,11 +358,11 @@ export default function ClientNavigation() {
             <div className="absolute left-1/2 transform -translate-x-1/2">
               <Link href="/" className="block">
                 <Image
-                  src={usesNewBrand ? "/img/branding/estucalia-blanco.png" : "/img/logo.png"}
+                  src="/img/branding/estucalia-horizontal-negativo.svg"
                   alt={t("navigation.homeLink")}
-                  width={usesNewBrand ? 251 : 180}
-                  height={usesNewBrand ? 72 : 100}
-                  className="h-10 w-auto"
+                  width={353}
+                  height={97}
+                  className="h-[34px] w-auto max-w-[42vw] object-contain sm:h-10"
                 />
               </Link>
             </div>
@@ -530,7 +530,16 @@ export default function ClientNavigation() {
             isOpen ? "visible translate-x-0" : "invisible -translate-x-full"
           }`}
         >
-          <div className="flex justify-end p-4">
+          <div className="flex items-center justify-between gap-3 p-4">
+            <Link href={mobileHref("/")} onClick={() => setIsOpen(false)} className="block min-w-0">
+              <Image
+                src="/img/branding/estucalia-horizontal-negativo.svg"
+                alt={t("navigation.homeLink")}
+                width={353}
+                height={97}
+                className="h-8 w-auto max-w-full object-contain"
+              />
+            </Link>
             <Button
               variant="outline"
               className="text-white rounded-full"

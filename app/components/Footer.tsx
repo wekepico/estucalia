@@ -33,8 +33,6 @@ export default function Footer() {
 
   if (loading) return null; // o tu loader si quieres
 
-  const logoSrc = footer?.logo || "/img/logo.png";
-
   return (
     <footer className="bg-black text-sm mx-auto w-full text-white py-20">
       <div className="max-w-[240rem] mx-auto md:px-15 sm:px-10 px-5 lg:px-20">
@@ -42,11 +40,11 @@ export default function Footer() {
           {/* Logo Column */}
           <div className="flex">
             <Image
-              src={logoSrc}
+              src="/img/branding/estucalia-vertical-negativo.svg"
               alt="Grupo Estucalia"
-              width={200}
-              height={100}
-              className="mb-6 -ml-2 h-14 w-auto absolute"
+              width={356}
+              height={139}
+              className="mb-6 h-14 w-auto absolute"
             />
             <div className="mt-36">
               <p className="text-gray-100">
