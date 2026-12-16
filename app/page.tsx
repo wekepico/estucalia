@@ -17,7 +17,7 @@ import { BACKEND_CACHE_REVALIDATE } from "@/lib/revalidate";
 import { getHome, type Lang } from "@/services/homeService";
 import { getBlogPage } from "@/services/bolgsServices";
 import HomeClient from "./HomeClient";
-import { buildAlternates } from "@/lib/seo";
+import { buildAlternates, withRasterSocialImages } from "@/lib/seo";
 
 // La página depende de ?lang=, así que se renderiza dinámicamente.
 // El cache real está en unstable_cache (debajo), no en la ruta.
@@ -70,7 +70,7 @@ export async function generateMetadata({
   const description = seo?.meta?.description || FALLBACK_DESCRIPTION;
   const ogImage = seo?.og?.image || undefined;
 
-  return {
+  return withRasterSocialImages({
     title,
     description,
     keywords: seo?.meta?.keywords || undefined,
@@ -93,7 +93,7 @@ export async function generateMetadata({
       description: seo?.twitter?.description || description,
       images: seo?.twitter?.image ? [seo.twitter.image] : undefined,
     },
-  };
+  });
 }
 
 export default async function HomePage({ searchParams }: SearchParams) {
