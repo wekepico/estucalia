@@ -134,7 +134,9 @@ export default async function RootLayout({
           name="google-site-verification"
           content="SV_2XLxWI_yLYQ-jQj1GRBHpIIjhTSr2Tz5Ca4VpOdY"
         />
-        <link rel="icon" href="/img/favicon.png" />
+        <link rel="icon" type="image/svg+xml" href="/img/branding/estucalia-vertical.svg" />
+        <link rel="icon" type="image/svg+xml" href="/img/branding/estucalia-vertical-negativo.svg" media="(prefers-color-scheme: dark)" />
+        <link rel="apple-touch-icon" href="/img/branding/estucalia-touch.png" />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" />
         <link
