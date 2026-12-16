@@ -23,6 +23,7 @@ import {
 } from "@/lib/i18nHelpers";
 import type { Category } from "@/services/categoriesService";
 import { htmlToText } from "@/lib/utils";
+import { productDocumentPath } from "@/lib/technicalDocuments";
 
 export default function CategoryClient() {
   const pathname = usePathname();
@@ -194,11 +195,12 @@ export default function CategoryClient() {
           informacion_general: null,
           aplicacion: null,
           documentacion:
-            prod.documents?.map((doc: any) => ({
-              nombre: doc.name || "",
-              accion: t("common.download") || "Descargar",
-              enlace: doc.file_url || doc.file_path || "",
-            })) || [],
+            prod.documents?.flatMap((doc: any) => {
+              const enlace = productDocumentPath(prod.slug, doc.file_url, doc.file_path);
+              return enlace
+                ? [{ nombre: doc.name || "", accion: t("common.download") || "Descargar", enlace }]
+                : [];
+            }) || [],
         };
       }) || [];
 

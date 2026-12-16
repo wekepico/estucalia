@@ -70,11 +70,6 @@
                             "nombre": "Certificado IQNet",
                             "accion": "Descargar",
                             "enlace": "/files/certificado-iqnet.pdf"
-                        },
-                        {
-                            "nombre": "Documento de Idoneidad Técnica",
-                            "accion": "Descargar",
-                            "enlace": "/files/dit-plus-espanol.pdf"
                         }
                     ]
                 },
@@ -117,11 +112,6 @@
                             "nombre": "Certificado IQNet",
                             "accion": "Descargar",
                             "enlace": "/files/certificado-iqnet.pdf"
-                        },
-                        {
-                            "nombre": "Documento de Idoneidad Técnica",
-                            "accion": "Descargar",
-                            "enlace": "/files/dit-plus-espanol.pdf"
                         }
                     ]
                 }
@@ -181,11 +171,6 @@
                             "nombre": "Declaración de Conformidad",
                             "accion": "Descargar",
                             "enlace": "/files/declaracion-conformidad-cementos-cola-estucalia-morteros.pdf"
-                        },
-                        {
-                            "nombre": "Documento de Idoneidad Técnica",
-                            "accion": "Descargar",
-                            "enlace": "/files/dit-plus-espanol.pdf"
                         }
                     ]
                 },
@@ -230,11 +215,6 @@
                             "nombre": "Declaración de Conformidad",
                             "accion": "Descargar",
                             "enlace": "/files/declaracion-conformidad-cementos-cola-estucalia-morteros.pdf"
-                        },
-                        {
-                            "nombre": "Documento de Idoneidad Técnica",
-                            "accion": "Descargar",
-                            "enlace": "/files/dit-plus-espanol.pdf"
                         }
                     ]
                 },
@@ -287,11 +267,6 @@
                             "nombre": "Declaración de Conformidad",
                             "accion": "Descargar",
                             "enlace": "/files/declaracion-conformidad-cementos-cola-estucalia-morteros.pdf"
-                        },
-                        {
-                            "nombre": "Documento de Idoneidad Técnica",
-                            "accion": "Descargar",
-                            "enlace": "/files/dit-plus-espanol.pdf"
                         }
                     ]
                 },
@@ -354,11 +329,6 @@
                             "nombre": "Declaración de Conformidad",
                             "accion": "Descargar",
                             "enlace": "/files/declaracion-conformidad-cementos-cola-estucalia-morteros.pdf"
-                        },
-                        {
-                            "nombre": "Documento de Idoneidad Técnica",
-                            "accion": "Descargar",
-                            "enlace": "/files/dit-plus-espanol.pdf"
                         }
                     ]
                 }
@@ -442,12 +412,7 @@
                         {
                             "nombre": "Declaración de Conformidad",
                             "accion": "Descargar",
-                            "enlace": "/files/Declaracion.conformidad.morteros.monocapa_grupo.estucalia.pdf"
-                        },
-                        {
-                            "nombre": "Documento de Idoneidad Técnica",
-                            "accion": "Descargar",
-                            "enlace": "/files/dit-plus-espanol.pdf"
+                            "enlace": "/files/declaracion-conformidad-estucalia-morteros.pdf"
                         }
                     ]
                 },
@@ -501,12 +466,7 @@
                         {
                             "nombre": "Declaración de Conformidad",
                             "accion": "Descargar",
-                            "enlace": "/files/Declaracion.conformidad.morteros.monocapa_grupo.estucalia.pdf"
-                        },
-                        {
-                            "nombre": "Documento de Idoneidad Técnica",
-                            "accion": "Descargar",
-                            "enlace": "/files/dit-plus-espanol.pdf"
+                            "enlace": "/files/declaracion-conformidad-estucalia-morteros.pdf"
                         }
                     ]
                 },
@@ -563,12 +523,7 @@
                         {
                             "nombre": "Declaración de Conformidad",
                             "accion": "Descargar",
-                            "enlace": "/files/Declaracion.conformidad.morteros.monocapa_grupo.estucalia.pdf"
-                        },
-                        {
-                            "nombre": "Documento de Idoneidad Técnica",
-                            "accion": "Descargar",
-                            "enlace": "/files/dit-plus-espanol.pdf"
+                            "enlace": "/files/declaracion-conformidad-estucalia-morteros.pdf"
                         }
                     ]
                 },
@@ -624,12 +579,7 @@
                         {
                             "nombre": "Declaración de Conformidad",
                             "accion": "Descargar",
-                            "enlace": "/files/Declaracion.conformidad.morteros.monocapa_grupo.estucalia.pdf"
-                        },
-                        {
-                            "nombre": "Documento de Idoneidad Técnica",
-                            "accion": "Descargar",
-                            "enlace": "/files/dit-plus-espanol.pdf"
+                            "enlace": "/files/declaracion-conformidad-estucalia-morteros.pdf"
                         }
                     ]
                 }
@@ -727,11 +677,6 @@
                             "nombre": "Declaración de Conformidad",
                             "accion": "Descargar",
                             "enlace": "/files/declaracion-conformidad-estucalia-morteros.pdf"
-                        },
-                        {
-                            "nombre": "Documento de Idoneidad Técnica",
-                            "accion": "Descargar",
-                            "enlace": "/files/dit-plus-espanol.pdf"
                         }
                     ]
                 }
@@ -790,16 +735,6 @@
                             "nombre": "Certificado IQNet",
                             "accion": "Descargar",
                             "enlace": "/files/certificado-iqnet.pdf"
-                        },
-                        {
-                            "nombre": "Declaración de Conformidad",
-                            "accion": "Descargar",
-                            "enlace": "/files/declaracion-conformidad-estucalia-morteros.pdf"
-                        },
-                        {
-                            "nombre": "Documento de Idoneidad Técnica",
-                            "accion": "Descargar",
-                            "enlace": "/files/dit-plus-espanol.pdf"
                         }
                     ]
                 },
@@ -847,16 +782,6 @@
                             "nombre": "Certificado IQNet",
                             "accion": "Descargar",
                             "enlace": "/files/certificado-iqnet.pdf"
-                        },
-                        {
-                            "nombre": "Declaración de Conformidad",
-                            "accion": "Descargar",
-                            "enlace": "/files/declaracion-conformidad-estucalia-morteros.pdf"
-                        },
-                        {
-                            "nombre": "Documento de Idoneidad Técnica",
-                            "accion": "Descargar",
-                            "enlace": "/files/dit-plus-espanol.pdf"
                         }
                     ]
                 }
@@ -912,16 +837,6 @@
                             "nombre": "Certificado IQNet",
                             "accion": "Descargar",
                             "enlace": "/files/certificado-iqnet.pdf"
-                        },
-                        {
-                            "nombre": "Declaración de Conformidad",
-                            "accion": "Descargar",
-                            "enlace": "/files/declaracion-conformidad-estucalia-morteros.pdf"
-                        },
-                        {
-                            "nombre": "Documento de Idoneidad Técnica",
-                            "accion": "Descargar",
-                            "enlace": "/files/dit-plus-espanol.pdf"
                         }
                     ]
                 },
@@ -961,16 +876,6 @@
                             "nombre": "Certificado IQNet",
                             "accion": "Descargar",
                             "enlace": "/files/certificado-iqnet.pdf"
-                        },
-                        {
-                            "nombre": "Declaración de Conformidad",
-                            "accion": "Descargar",
-                            "enlace": "/files/declaracion-conformidad-estucalia-morteros.pdf"
-                        },
-                        {
-                            "nombre": "Documento de Idoneidad Técnica",
-                            "accion": "Descargar",
-                            "enlace": "/files/dit-plus-espanol.pdf"
                         }
                     ]
                 },
@@ -1020,16 +925,6 @@
                             "nombre": "Certificado IQNet",
                             "accion": "Descargar",
                             "enlace": "/files/certificado-iqnet.pdf"
-                        },
-                        {
-                            "nombre": "Declaración de Conformidad",
-                            "accion": "Descargar",
-                            "enlace": "/files/declaracion-conformidad-estucalia-morteros.pdf"
-                        },
-                        {
-                            "nombre": "Documento de Idoneidad Técnica",
-                            "accion": "Descargar",
-                            "enlace": "/files/dit-plus-espanol.pdf"
                         }
                     ]
                 },
@@ -1066,16 +961,6 @@
                             "nombre": "Certificado IQNet",
                             "accion": "Descargar",
                             "enlace": "/files/certificado-iqnet.pdf"
-                        },
-                        {
-                            "nombre": "Declaración de Conformidad",
-                            "accion": "Descargar",
-                            "enlace": "/files/declaracion-conformidad-estucalia-morteros.pdf"
-                        },
-                        {
-                            "nombre": "Documento de Idoneidad Técnica",
-                            "accion": "Descargar",
-                            "enlace": "/files/dit-plus-espanol.pdf"
                         }
                     ]
                 },
@@ -1113,16 +998,6 @@
                             "nombre": "Certificado IQNet",
                             "accion": "Descargar",
                             "enlace": "/files/certificado-iqnet.pdf"
-                        },
-                        {
-                            "nombre": "Declaración de Conformidad",
-                            "accion": "Descargar",
-                            "enlace": "/files/declaracion-conformidad-estucalia-morteros.pdf"
-                        },
-                        {
-                            "nombre": "Documento de Idoneidad Técnica",
-                            "accion": "Descargar",
-                            "enlace": "/files/dit-plus-espanol.pdf"
                         }
                     ]
                 },
@@ -1227,11 +1102,6 @@
                             "nombre": "Declaración de Conformidad",
                             "accion": "Descargar",
                             "enlace": "/files/declaracion-conformidad-estucalia-morteros.pdf"
-                        },
-                        {
-                            "nombre": "Documento de Idoneidad Técnica",
-                            "accion": "Descargar",
-                            "enlace": "/files/dit-plus-espanol.pdf"
                         }
                     ]
                 },
@@ -1272,16 +1142,6 @@
                             "nombre": "Certificado IQNet",
                             "accion": "Descargar",
                             "enlace": "/files/certificado-iqnet.pdf"
-                        },
-                        {
-                            "nombre": "Declaración de Conformidad",
-                            "accion": "Descargar",
-                            "enlace": "/files/declaracion-conformidad-estucalia-morteros.pdf"
-                        },
-                        {
-                            "nombre": "Documento de Idoneidad Técnica",
-                            "accion": "Descargar",
-                            "enlace": "/files/dit-plus-espanol.pdf"
                         }
                     ]
                 }
@@ -1339,16 +1199,6 @@
                             "nombre": "Certificado IQNet",
                             "accion": "Descargar",
                             "enlace": "/files/certificado-iqnet.pdf"
-                        },
-                        {
-                            "nombre": "Declaración de Conformidad",
-                            "accion": "Descargar",
-                            "enlace": "/files/declaracion-conformidad-estucalia-morteros.pdf"
-                        },
-                        {
-                            "nombre": "Documento de Idoneidad Técnica",
-                            "accion": "Descargar",
-                            "enlace": "/files/dit-plus-espanol.pdf"
                         }
                     ]
                 },
@@ -1392,16 +1242,6 @@
                             "nombre": "Certificado IQNet",
                             "accion": "Descargar",
                             "enlace": "/files/certificado-iqnet.pdf"
-                        },
-                        {
-                            "nombre": "Declaración de Conformidad",
-                            "accion": "Descargar",
-                            "enlace": "/files/declaracion-conformidad-estucalia-morteros.pdf"
-                        },
-                        {
-                            "nombre": "Documento de Idoneidad Técnica",
-                            "accion": "Descargar",
-                            "enlace": "/files/dit-plus-espanol.pdf"
                         }
                     ]
                 }
@@ -1462,16 +1302,6 @@
                             "nombre": "Certificado IQNet",
                             "accion": "Descargar",
                             "enlace": "/files/certificado-iqnet.pdf"
-                        },
-                        {
-                            "nombre": "Declaración de Conformidad",
-                            "accion": "Descargar",
-                            "enlace": "/files/declaracion-conformidad-estucalia-morteros.pdf"
-                        },
-                        {
-                            "nombre": "Documento de Idoneidad Técnica",
-                            "accion": "Descargar",
-                            "enlace": "/files/dit-plus-espanol.pdf"
                         }
                     ]
                 }
