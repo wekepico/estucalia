@@ -70,11 +70,6 @@
                             "nombre": "IQNet Certificate",
                             "accion": "Download",
                             "enlace": "/files/certificado-iqnet.pdf"
-                        },
-                        {
-                            "nombre": "Technical Suitability Document",
-                            "accion": "Download",
-                            "enlace": "/files/dit-plus-espanol.pdf"
                         }
                     ]
                 },
@@ -117,11 +112,6 @@
                             "nombre": "IQNet Certificate",
                             "accion": "Download",
                             "enlace": "/files/certificado-iqnet.pdf"
-                        },
-                        {
-                            "nombre": "Technical Suitability Document",
-                            "accion": "Download",
-                            "enlace": "/files/dit-plus-espanol.pdf"
                         }
                     ]
                 }
@@ -181,11 +171,6 @@
                             "nombre": "Conformity Declaration",
                             "accion": "Download",
                             "enlace": "/files/declaracion-conformidad-cementos-cola-estucalia-morteros.pdf"
-                        },
-                        {
-                            "nombre": "Technical Suitability Document",
-                            "accion": "Download",
-                            "enlace": "/files/dit-plus-espanol.pdf"
                         }
                     ]
                 },
@@ -230,11 +215,6 @@
                             "nombre": "Conformity Declaration",
                             "accion": "Download",
                             "enlace": "/files/declaracion-conformidad-cementos-cola-estucalia-morteros.pdf"
-                        },
-                        {
-                            "nombre": "Technical Suitability Document",
-                            "accion": "Download",
-                            "enlace": "/files/dit-plus-espanol.pdf"
                         }
                     ]
                 },
@@ -287,11 +267,6 @@
                             "nombre": "Conformity Declaration",
                             "accion": "Download",
                             "enlace": "/files/declaracion-conformidad-cementos-cola-estucalia-morteros.pdf"
-                        },
-                        {
-                            "nombre": "Technical Suitability Document",
-                            "accion": "Download",
-                            "enlace": "/files/dit-plus-espanol.pdf"
                         }
                     ]
                 },
@@ -354,11 +329,6 @@
                             "nombre": "Conformity Declaration",
                             "accion": "Download",
                             "enlace": "/files/declaracion-conformidad-cementos-cola-estucalia-morteros.pdf"
-                        },
-                        {
-                            "nombre": "Technical Suitability Document",
-                            "accion": "Download",
-                            "enlace": "/files/dit-plus-espanol.pdf"
                         }
                     ]
                 }
@@ -442,12 +412,7 @@
                         {
                             "nombre": "Conformity Declaration",
                             "accion": "Download",
-                            "enlace": "/files/Declaracion.conformidad.morteros.monocapa_grupo.estucalia.pdf"
-                        },
-                        {
-                            "nombre": "Technical Suitability Document",
-                            "accion": "Download",
-                            "enlace": "/files/dit-plus-espanol.pdf"
+                            "enlace": "/files/declaracion-conformidad-estucalia-morteros.pdf"
                         }
                     ]
                 },
@@ -501,12 +466,7 @@
                         {
                             "nombre": "Conformity Declaration",
                             "accion": "Download",
-                            "enlace": "/files/Declaracion.conformidad.morteros.monocapa_grupo.estucalia.pdf"
-                        },
-                        {
-                            "nombre": "Technical Suitability Document",
-                            "accion": "Download",
-                            "enlace": "/files/dit-plus-espanol.pdf"
+                            "enlace": "/files/declaracion-conformidad-estucalia-morteros.pdf"
                         }
                     ]
                 },
@@ -563,12 +523,7 @@
                         {
                             "nombre": "Conformity Declaration",
                             "accion": "Download",
-                            "enlace": "/files/Declaracion.conformidad.morteros.monocapa_grupo.estucalia.pdf"
-                        },
-                        {
-                            "nombre": "Technical Suitability Document",
-                            "accion": "Download",
-                            "enlace": "/files/dit-plus-espanol.pdf"
+                            "enlace": "/files/declaracion-conformidad-estucalia-morteros.pdf"
                         }
                     ]
                 },
@@ -624,12 +579,7 @@
                         {
                             "nombre": "Conformity Declaration",
                             "accion": "Download",
-                            "enlace": "/files/Declaracion.conformidad.morteros.monocapa_grupo.estucalia.pdf"
-                        },
-                        {
-                            "nombre": "Technical Suitability Document",
-                            "accion": "Download",
-                            "enlace": "/files/dit-plus-espanol.pdf"
+                            "enlace": "/files/declaracion-conformidad-estucalia-morteros.pdf"
                         }
                     ]
                 }
@@ -727,11 +677,6 @@
                             "nombre": "Conformity Declaration",
                             "accion": "Download",
                             "enlace": "/files/declaracion-conformidad-estucalia-morteros.pdf"
-                        },
-                        {
-                            "nombre": "Technical Suitability Document",
-                            "accion": "Download",
-                            "enlace": "/files/dit-plus-espanol.pdf"
                         }
                     ]
                 }
@@ -790,16 +735,6 @@
                             "nombre": "IQNet Certificate",
                             "accion": "Download",
                             "enlace": "/files/certificado-iqnet.pdf"
-                        },
-                        {
-                            "nombre": "Conformity Declaration",
-                            "accion": "Download",
-                            "enlace": "/files/declaracion-conformidad-estucalia-morteros.pdf"
-                        },
-                        {
-                            "nombre": "Technical Suitability Document",
-                            "accion": "Download",
-                            "enlace": "/files/dit-plus-espanol.pdf"
                         }
                     ]
                 },
@@ -847,16 +782,6 @@
                             "nombre": "IQNet Certificate",
                             "accion": "Download",
                             "enlace": "/files/certificado-iqnet.pdf"
-                        },
-                        {
-                            "nombre": "Conformity Declaration",
-                            "accion": "Download",
-                            "enlace": "/files/declaracion-conformidad-estucalia-morteros.pdf"
-                        },
-                        {
-                            "nombre": "Technical Suitability Document",
-                            "accion": "Download",
-                            "enlace": "/files/dit-plus-espanol.pdf"
                         }
                     ]
                 }
@@ -912,16 +837,6 @@
                             "nombre": "IQNet Certificate",
                             "accion": "Download",
                             "enlace": "/files/certificado-iqnet.pdf"
-                        },
-                        {
-                            "nombre": "Conformity Declaration",
-                            "accion": "Download",
-                            "enlace": "/files/declaracion-conformidad-estucalia-morteros.pdf"
-                        },
-                        {
-                            "nombre": "Technical Suitability Document",
-                            "accion": "Download",
-                            "enlace": "/files/dit-plus-espanol.pdf"
                         }
                     ]
                 },
@@ -961,16 +876,6 @@
                             "nombre": "IQNet Certificate",
                             "accion": "Download",
                             "enlace": "/files/certificado-iqnet.pdf"
-                        },
-                        {
-                            "nombre": "Conformity Declaration",
-                            "accion": "Download",
-                            "enlace": "/files/declaracion-conformidad-estucalia-morteros.pdf"
-                        },
-                        {
-                            "nombre": "Technical Suitability Document",
-                            "accion": "Download",
-                            "enlace": "/files/dit-plus-espanol.pdf"
                         }
                     ]
                 },
@@ -1020,16 +925,6 @@
                             "nombre": "IQNet Certificate",
                             "accion": "Download",
                             "enlace": "/files/certificado-iqnet.pdf"
-                        },
-                        {
-                            "nombre": "Declaration of Conformity",
-                            "accion": "Download",
-                            "enlace": "/files/declaracion-conformidad-estucalia-morteros.pdf"
-                        },
-                        {
-                            "nombre": "Technical Suitability Document",
-                            "accion": "Download",
-                            "enlace": "/files/dit-plus-espanol.pdf"
                         }
                     ]
                 },
@@ -1066,16 +961,6 @@
                             "nombre": "IQNet Certificate",
                             "accion": "Download",
                             "enlace": "/files/certificado-iqnet.pdf"
-                        },
-                        {
-                            "nombre": "Declaration of Conformity",
-                            "accion": "Download",
-                            "enlace": "/files/declaracion-conformidad-estucalia-morteros.pdf"
-                        },
-                        {
-                            "nombre": "Technical Suitability Document",
-                            "accion": "Download",
-                            "enlace": "/files/dit-plus-espanol.pdf"
                         }
                     ]
                 },
@@ -1113,16 +998,6 @@
                             "nombre": "IQNet Certificate",
                             "accion": "Download",
                             "enlace": "/files/certificado-iqnet.pdf"
-                        },
-                        {
-                            "nombre": "Conformity Declaration",
-                            "accion": "Download",
-                            "enlace": "/files/declaracion-conformidad-estucalia-morteros.pdf"
-                        },
-                        {
-                            "nombre": "Technical Suitability Document",
-                            "accion": "Download",
-                            "enlace": "/files/dit-plus-espanol.pdf"
                         }
                     ]
                 },
@@ -1209,16 +1084,6 @@
                             "nombre": "IQNet Certificate",
                             "accion": "Download",
                             "enlace": "/files/certificado-iqnet.pdf"
-                        },
-                        {
-                            "nombre": "Conformity Declaration",
-                            "accion": "Download",
-                            "enlace": "/files/declaracion-conformidad-estucalia-morteros.pdf"
-                        },
-                        {
-                            "nombre": "Technical Suitability Document",
-                            "accion": "Download",
-                            "enlace": "/files/dit-plus-espanol.pdf"
                         }
                     ]
                 }
@@ -1297,11 +1162,6 @@
                             "nombre": "Conformity Declaration",
                             "accion": "Download",
                             "enlace": "/files/declaracion-conformidad-estucalia-morteros.pdf"
-                        },
-                        {
-                            "nombre": "Technical Suitability Document",
-                            "accion": "Download",
-                            "enlace": "/files/dit-plus-espanol.pdf"
                         }
                     ]
                 },
@@ -1342,11 +1202,6 @@
                             "nombre": "IQNet Certificate",
                             "accion": "Download",
                             "enlace": "/files/certificado-iqnet.pdf"
-                        },
-                        {
-                            "nombre": "Technical Suitability Document",
-                            "accion": "Download",
-                            "enlace": "/files/dit-plus-espanol.pdf"
                         }
                     ]
                 }
@@ -1404,11 +1259,6 @@
                             "nombre": "IQNet Certificate",
                             "accion": "Download",
                             "enlace": "/files/certificado-iqnet.pdf"
-                        },
-                        {
-                            "nombre": "Technical Suitability Document",
-                            "accion": "Download",
-                            "enlace": "/files/dit-plus-espanol.pdf"
                         }
                     ]
                 },
@@ -1452,16 +1302,6 @@
                             "nombre": "IQNet Certificate",
                             "accion": "Download",
                             "enlace": "/files/certificado-iqnet.pdf"
-                        },
-                        {
-                            "nombre": "Conformity Declaration",
-                            "accion": "Download",
-                            "enlace": "/files/declaracion-conformidad-estucalia-morteros.pdf"
-                        },
-                        {
-                            "nombre": "Technical Suitability Document",
-                            "accion": "Download",
-                            "enlace": "/files/dit-plus-espanol.pdf"
                         }
                     ]
                 }
